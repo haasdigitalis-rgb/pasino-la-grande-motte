@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" role="img" aria-label="Pasino La Grande Motte">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8C874"/>
+      <stop offset="1" stop-color="#C9A24B"/>
+    </linearGradient>
+  </defs>
+  <!-- emblème : losange façon jeton -->
+  <g transform="translate(6 8)">
+    <rect x="6" y="6" width="36" height="36" rx="8" transform="rotate(45 24 24)" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+    <circle cx="24" cy="24" r="9" fill="url(#gold)"/>
+    <text x="24" y="29" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="700" fill="#0A1628">P</text>
+  </g>
+  <!-- wordmark -->
+  <text x="64" y="33" font-family="Playfair Display, Georgia, serif" font-size="26" font-weight="700" fill="url(#gold)" letter-spacing="2">PASINO</text>
+  <text x="65" y="50" font-family="Inter, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#E8C874" letter-spacing="3.5">LA GRANDE MOTTE</text>
+</svg>

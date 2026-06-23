@@ -1,0 +1,29 @@
+# Hub Pasino La Grande Motte — robots.txt
+# Site ouvert à l'indexation classique + aux robots IA (AI-Ready)
+
+User-agent: *
+Allow: /
+
+# --- Moteurs de recherche ---
+User-agent: Googlebot
+Allow: /
+User-agent: Bingbot
+Allow: /
+
+# --- Robots IA (allowlist explicite) ---
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://pasino-la-grande-motte.fr/sitemap.xml
